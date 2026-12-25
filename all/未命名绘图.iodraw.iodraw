@@ -84,6 +84,12 @@
         <mxCell id="BeEZECcuZiFyOBXRZk__-23" value="D1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
           <mxGeometry x="290" y="280" width="50" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="BeEZECcuZiFyOBXRZk__-24" value="R1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="400" y="370" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BeEZECcuZiFyOBXRZk__-25" value="R2" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="400" y="510" width="50" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
