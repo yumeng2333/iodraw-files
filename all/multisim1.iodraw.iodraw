@@ -59,6 +59,12 @@
             <mxPoint x="150" y="340" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="oO9X7edaHARRxz0S6MaF-18" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="oO9X7edaHARRxz0S6MaF-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="336" y="340" as="sourcePoint" />
+            <mxPoint x="159.86" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
