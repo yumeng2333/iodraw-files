@@ -21,8 +21,11 @@
         <mxCell id="BeEZECcuZiFyOBXRZk__-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="BeEZECcuZiFyOBXRZk__-3" target="BeEZECcuZiFyOBXRZk__-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="BeEZECcuZiFyOBXRZk__-6" value="V1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="310" y="378" width="40" height="30" as="geometry" />
+        <mxCell id="BeEZECcuZiFyOBXRZk__-6" value="V1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="250" y="370" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BeEZECcuZiFyOBXRZk__-7" value="V1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="260" y="380" width="50" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
