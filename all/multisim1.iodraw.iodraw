@@ -17,13 +17,13 @@
           <mxGeometry x="120" y="250" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oO9X7edaHARRxz0S6MaF-6" value="R" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=7;fontSize=23;" vertex="1" parent="1">
-          <mxGeometry x="320" y="113" width="40" height="40" as="geometry" />
+          <mxGeometry x="210" y="260" width="40" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oO9X7edaHARRxz0S6MaF-7" value="L" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=7;fontSize=23;" vertex="1" parent="1">
-          <mxGeometry x="440" y="133" width="40" height="40" as="geometry" />
+          <mxGeometry x="300" y="260" width="40" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oO9X7edaHARRxz0S6MaF-8" value="C" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=7;fontSize=23;" vertex="1" parent="1">
-          <mxGeometry x="440" y="93" width="40" height="40" as="geometry" />
+          <mxGeometry x="360" y="260" width="40" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
