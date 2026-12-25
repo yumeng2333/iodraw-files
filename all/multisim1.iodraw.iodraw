@@ -16,8 +16,14 @@
         <mxCell id="oO9X7edaHARRxz0S6MaF-4" value="" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.signal_sources.source;aspect=fixed;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];elSignalType=dc1;rotation=-90;" vertex="1" parent="1">
           <mxGeometry x="120" y="250" width="60" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="oO9X7edaHARRxz0S6MaF-6" value="R" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="oO9X7edaHARRxz0S6MaF-6" value="R" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="325" y="118" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oO9X7edaHARRxz0S6MaF-7" value="L" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="445" y="138" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oO9X7edaHARRxz0S6MaF-8" value="C" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="445" y="98" width="30" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
