@@ -4,60 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="-OCEXAShcQq_s13e-leY-1" value="" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.resistors.resistor_2;rotation=90;" vertex="1" parent="1">
-          <mxGeometry x="440" y="555" width="100" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-2" value="" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;rotation=90;" vertex="1" parent="1">
-          <mxGeometry x="330" y="535" width="100" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-4" value="" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.signal_sources.source;aspect=fixed;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];elSignalType=ac;" vertex="1" parent="1">
-          <mxGeometry x="180" y="540" width="60" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-5" value="R1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
-          <mxGeometry x="505" y="556" width="50" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-6" value="C1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
-          <mxGeometry x="414" y="551" width="50" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="-OCEXAShcQq_s13e-leY-7" target="-OCEXAShcQq_s13e-leY-2">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="380" y="440" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-7" value="" style="pointerEvents=1;fillColor=strokeColor;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.diodes.diode;" vertex="1" parent="1">
-          <mxGeometry x="240" y="430" width="66.67" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-8" value="D1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
-          <mxGeometry x="265" y="360" width="50" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="-OCEXAShcQq_s13e-leY-4" target="-OCEXAShcQq_s13e-leY-7">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="210" y="440" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="-OCEXAShcQq_s13e-leY-1" target="-OCEXAShcQq_s13e-leY-7">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="-OCEXAShcQq_s13e-leY-4" target="-OCEXAShcQq_s13e-leY-2">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="210" y="655" />
-              <mxPoint x="380" y="655" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="-OCEXAShcQq_s13e-leY-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="-OCEXAShcQq_s13e-leY-1" target="-OCEXAShcQq_s13e-leY-4">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="490" y="655" />
-              <mxPoint x="210" y="655" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
