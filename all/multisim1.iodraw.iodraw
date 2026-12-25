@@ -7,7 +7,7 @@
         <mxCell id="oO9X7edaHARRxz0S6MaF-1" value="R" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.resistors.resistor_2;rotation=90;" vertex="1" parent="1">
           <mxGeometry x="214" y="270" width="100" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="oO9X7edaHARRxz0S6MaF-2" value="" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;rotation=90;" vertex="1" parent="1">
+        <mxCell id="oO9X7edaHARRxz0S6MaF-2" value="C" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;rotation=90;" vertex="1" parent="1">
           <mxGeometry x="390" y="250" width="100" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oO9X7edaHARRxz0S6MaF-3" value="L&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.inductors.inductor_3;rotation=90;" vertex="1" parent="1">
