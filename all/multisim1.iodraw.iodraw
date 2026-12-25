@@ -65,8 +65,8 @@
             <mxPoint x="159.86" y="320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oO9X7edaHARRxz0S6MaF-19" value="R" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=7;fontSize=23;" vertex="1" parent="1">
-          <mxGeometry x="170" y="260" width="40" height="40" as="geometry" />
+        <mxCell id="oO9X7edaHARRxz0S6MaF-19" value="I&lt;sub&gt;A&lt;/sub&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;strokeWidth=7;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="170" y="255" width="40" height="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
