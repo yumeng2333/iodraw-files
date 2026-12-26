@@ -110,8 +110,8 @@
         <mxCell id="I5sryMHHLvpmQV6_Ms2B-33" value="&lt;div&gt;Rb2&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
           <mxGeometry x="240" y="265" width="60" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="I5sryMHHLvpmQV6_Ms2B-34" value="Rb1&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
-          <mxGeometry x="255" y="160" width="60" height="70" as="geometry" />
+        <mxCell id="I5sryMHHLvpmQV6_Ms2B-34" value="&lt;div&gt;Cb&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="155" y="150" width="50" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
