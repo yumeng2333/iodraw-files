@@ -16,6 +16,9 @@
         <mxCell id="I5sryMHHLvpmQV6_Ms2B-5" value="" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;" vertex="1" parent="1">
           <mxGeometry x="130" y="190" width="100" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="I5sryMHHLvpmQV6_Ms2B-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.008;entryY=-0.032;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="I5sryMHHLvpmQV6_Ms2B-4" target="I5sryMHHLvpmQV6_Ms2B-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
