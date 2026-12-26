@@ -56,13 +56,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="I5sryMHHLvpmQV6_Ms2B-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.546;entryY=-0.093;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="I5sryMHHLvpmQV6_Ms2B-10" target="I5sryMHHLvpmQV6_Ms2B-11">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="352" y="390" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
