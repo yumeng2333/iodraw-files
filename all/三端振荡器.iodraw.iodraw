@@ -123,8 +123,11 @@
         <mxCell id="I5sryMHHLvpmQV6_Ms2B-36" value="&lt;div&gt;Ce&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
           <mxGeometry x="400" y="290" width="50" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="I5sryMHHLvpmQV6_Ms2B-37" value="&lt;div&gt;Rb2&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
-          <mxGeometry x="267.5" y="320" width="60" height="40" as="geometry" />
+        <mxCell id="I5sryMHHLvpmQV6_Ms2B-37" value="&lt;div&gt;Re&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="295" y="320" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="I5sryMHHLvpmQV6_Ms2B-38" value="L1&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="465" y="100" width="50" height="70" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
