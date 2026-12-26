@@ -95,7 +95,7 @@
         <mxCell id="I5sryMHHLvpmQV6_Ms2B-28" value="Vcc" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
           <mxGeometry x="565" y="30" width="60" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="I5sryMHHLvpmQV6_Ms2B-29" value="L1&lt;div&gt;·&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
+        <mxCell id="I5sryMHHLvpmQV6_Ms2B-29" value="L1&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=22;" vertex="1" parent="1">
           <mxGeometry x="455" y="90" width="50" height="70" as="geometry" />
         </mxCell>
       </root>
